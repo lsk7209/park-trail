@@ -1,7 +1,6 @@
 {
   "changed": true,
   "changedParks": [
-    "yosemite",
     "yellowstone"
   ],
   "parkCount": 6,
@@ -10,5 +9,5 @@
   "campgroundCount": 43,
   "dryRun": false,
   "secretPrinted": false,
-  "generatedAt": "2026-11-26T18:59:18.140Z"
+  "generatedAt": "2026-11-30T22:31:07.810Z"
 }

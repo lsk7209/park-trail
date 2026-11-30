@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-11-26T18:59:18.140Z",
+  "fetchedAt": "2026-11-30T22:31:07.810Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,7 +12,6 @@
     "acad"
   ],
   "changedParks": [
-    "yosemite",
     "yellowstone"
   ],
   "parks": [
@@ -1553,7 +1552,7 @@
           "name": "Bridge Bay Campground",
           "url": "https://www.nps.gov/yell/planyourvisit/bridgebaycg.htm",
           "description": "Bridge Bay Campground—elevation 7,800 feet (2377 m)—is located near Yellowstone Lake, one of the largest, high-elevation, fresh-water lakes in North America. Campers at Bridge Bay will enjoy spectacular views of the lake and the Absaroka Range rising above the lake's eastern shore. This campground is reservable through Recreation.gov and operated by Yellowstone National Park Lodges.",
-          "reservationUrl": "https://www.recreation.gov/search?q=Yellowstone%20National%20Park&entity_id=2988&entity_type=recarea&inventory_type=camping&inventory_type=day%20use&inventory_type=rec%20area",
+          "reservationUrl": "https://www.recreation.gov/camping/campgrounds/10399775",
           "weatherOverview": "Yellowstone's weather can vary greatly within a day and throughout the park. Snow can fall every month of the year. Summer highs reach 70–80°F (25–30°C) during the day, but nights can be cool (and it may freeze at higher elevations). During spring and fall, daytime highs range from 30–60°F (0–20°C), with overnight lows",
           "numberOfSitesReservable": "432",
           "numberOfSitesFirstComeFirstServe": "0"
@@ -1563,7 +1562,7 @@
           "name": "Canyon Campground",
           "url": "https://www.nps.gov/yell/planyourvisit/canyoncg.htm",
           "description": "Canyon Campground—elevation 7,900 feet (2408 m)—lies in a lodgepole pine forest at Canyon Village, south of the Washburn range and near the breath-taking Grand Canyon of the Yellowstone River. Canyon Village offers stores, restaurants, and lodging. Nearby hikes include Cascade Lake, Mount Washburn, and the Canyon Rim trails. This campground is reservable through Recreation.gov and operated by Yellowstone National Park Lodges.",
-          "reservationUrl": "https://www.recreation.gov/search?q=Yellowstone%20National%20Park&entity_id=2988&entity_type=recarea&inventory_type=camping&inventory_type=day%20use&inventory_type=rec%20area",
+          "reservationUrl": "https://www.recreation.gov/camping/campgrounds/10400226",
           "weatherOverview": "Yellowstone's weather can vary greatly within a day and throughout the park. Snow can fall every month of the year. Summer highs reach 70–80°F (25–30°C) during the day, but nights can be cool (and it may freeze at higher elevations). During spring and fall, daytime highs range from 30–60°F (0–20°C), with overnight lows",
           "numberOfSitesReservable": "273",
           "numberOfSitesFirstComeFirstServe": "0"
@@ -1573,7 +1572,7 @@
           "name": "Fishing Bridge RV Park",
           "url": "https://www.nps.gov/yell/planyourvisit/fishingbridgecg.htm",
           "description": "Fishing Bridge RV Park—elevation 7,800 feet (2377 m)—is located near the Yellowstone River where it exits Yellowstone Lake on its way toward the Grand Canyon of the Yellowstone. Only campground in Yellowstone to offer water, sewer, and electrical hookups. Because grizzly bears frequent the area, no tents or tent campers are allowed. This campground is reservable through Recreation.gov and operated by Yellowstone National Park Lodges.",
-          "reservationUrl": "https://www.recreation.gov/search?q=Yellowstone%20National%20Park&entity_id=2988&entity_type=recarea&inventory_type=camping&inventory_type=day%20use&inventory_type=rec%20area",
+          "reservationUrl": "https://www.recreation.gov/camping/campgrounds/10400505",
           "weatherOverview": "Yellowstone's weather can vary greatly within a day and throughout the park. Snow can fall every month of the year. Summer highs reach 70–80°F (25–30°C) during the day, but nights can be cool (and it may freeze at higher elevations). During spring and fall, daytime highs range from 30–60°F (0–20°C), with overnight lows",
           "numberOfSitesReservable": "310",
           "numberOfSitesFirstComeFirstServe": "0"
@@ -1583,7 +1582,7 @@
           "name": "Grant Village Campground",
           "url": "https://www.nps.gov/yell/planyourvisit/grantcg.htm",
           "description": "Grant Campground—elevation 7,800 feet (2377 m)—is located in Grant Village, just off the Grand Loop Road at the south end of Yellowstone Lake. It is one of the larger campgrounds in the park. Group and wheel-chair accessible sites are available. Nearby there are stores, a restaurant, gas station, visitor center, and boat ramp. This campground is reservable through Recreation.gov and operated by Yellowstone National Park Lodges.",
-          "reservationUrl": "https://www.recreation.gov/search?q=Yellowstone%20National%20Park&entity_id=2988&entity_type=recarea&inventory_type=camping&inventory_type=day%20use&inventory_type=rec%20area",
+          "reservationUrl": "https://www.recreation.gov/camping/campgrounds/10400828",
           "weatherOverview": "Yellowstone's weather can vary greatly within a day and throughout the park. Snow can fall every month of the year. Summer highs reach 70–80°F (25–30°C) during the day, but nights can be cool (and it may freeze at higher elevations). During spring and fall, daytime highs range from 30–60°F (0–20°C), with overnight lows",
           "numberOfSitesReservable": "430",
           "numberOfSitesFirstComeFirstServe": "0"
@@ -1613,7 +1612,7 @@
           "name": "Madison Campground",
           "url": "https://www.nps.gov/yell/planyourvisit/madisoncg.htm",
           "description": "Madison Campground—elevation 6,800 feet (2073 m)—sits about 14 miles east from the town of West Yellowstone and 16 miles north of Old Faithful. Nearby, the Gibbon and Firehole rivers join to form the Madison River. In early summer, meadows teem with wildflowers and bison. In September and October, you can often hear bugling elk. This campground is reservable through Recreation.gov and operated by Yellowstone National Park Lodges.",
-          "reservationUrl": "https://www.recreation.gov/search?q=Yellowstone%20National%20Park&entity_id=2988&entity_type=recarea&inventory_type=camping&inventory_type=day%20use&inventory_type=rec%20area",
+          "reservationUrl": "https://www.recreation.gov/camping/campgrounds/10399482",
           "weatherOverview": "Yellowstone's weather can vary greatly within a day and throughout the park. Snow can fall every month of the year. Summer highs reach 70–80°F (25–30°C) during the day, but nights can be cool (and it may freeze at higher elevations). During spring and fall, daytime highs range from 30–60°F (0–20°C), with overnight lows",
           "numberOfSitesReservable": "278",
           "numberOfSitesFirstComeFirstServe": "0"
@@ -1663,13 +1662,13 @@
           "name": "Tower Fall Campground",
           "url": "https://www.nps.gov/yell/planyourvisit/towerfallcg.htm",
           "description": "Tower Fall Campground—elevation 6,600 feet (2012 m)—is located on the north side of the steep, winding, road to Dunraven Pass. The campground is near the Tower General Store and Tower Fall. The Lamar Valley, with spectacular wildlife viewing opportunities, is located nearby as are several hiking trails. Roosevelt Lodge, a short drive from the campground, offers dining and horseback riding. This is a reservable campground run by the National Park Service.",
-          "reservationUrl": "",
+          "reservationUrl": "https://www.recreation.gov/camping/campgrounds/259308",
           "weatherOverview": "Yellowstone's weather can vary greatly within a day and throughout the park. Snow can fall every month of the year. Summer highs reach 70–80°F (25–30°C) during the day, but nights can be cool (and it may freeze at higher elevations). During spring and fall, daytime highs range from 30–60°F (0–20°C), with overnight lows",
           "numberOfSitesReservable": "31",
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "0736023bdb7029bf09059aa0eb549d50931fbe34de875d1a6df09573fb3d4d8e"
+      "contentHash": "f6de4b5a701bed8637a24f92ce167673b0d220bfd0d1f06f0bef9d1bdae782f0"
     },
     {
       "parkCode": "acad",
