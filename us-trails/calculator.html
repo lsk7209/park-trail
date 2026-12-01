@@ -45,6 +45,16 @@
         </div>
       </div>
     </section>
+    <section class="section tight wrap" aria-labelledby="calculator-examples">
+      <div class="panel">
+        <h2 id="calculator-examples">How the time estimate works</h2>
+        <p>Moving time = (distance in miles ÷ selected miles per hour + elevation gain in feet ÷ 2,000) × adjustment. The calculator rounds to the nearest minute, with a five-minute minimum. Breaks, stops, trail conditions and the return plan need separate time.</p>
+        <h3>Short route example</h3>
+        <p>For 1.2 miles and 55 feet of gain at the Average pace (3.1 mph) with the Kids or stroller adjustment (1.18), the estimate is (1.2 ÷ 3.1 + 55 ÷ 2,000) × 1.18 × 60 = <strong>29 minutes of moving time</strong>.</p>
+        <h3>Applying it to a route</h3>
+        <p>The site's <a href="parks/yosemite/trails/lower-yosemite-fall-loop.html">Lower Yosemite Fall Loop sample profile</a> lists 1.2 miles and 55 feet of gain, so it produces the 29-minute example above with those settings. These are demo route numbers, not a current park measurement or an accessibility claim. Verify the route and current conditions with <a href="https://www.nps.gov/yose/planyourvisit/accessibility.htm">Yosemite National Park accessibility information</a>, then add time for breaks and your return.</p>
+      </div>
+    </section>
     <section class="section tight wrap article-body" aria-labelledby="calculator-use-heading">
       <article class="panel">
         <h2 id="calculator-use-heading">What this estimate does—and does not—tell you</h2>
@@ -80,7 +90,7 @@
       const h = Math.floor(minutes / 60);
       const m = minutes % 60;
       document.getElementById("timeOut").textContent = h ? `${h}h ${m}m` : `${m}m`;
-      document.getElementById("effortOut").textContent = minutes < 55 ? "Easy planning band for most groups." : minutes < 120 ? "Moderate outing; plan breaks and water." : "Longer outing; verify terrain and turnaround time.";
+      document.getElementById("effortOut").textContent = minutes < 55 ? "Short moving-time estimate; add breaks and a return buffer." : minutes < 120 ? "Allow more time for breaks, water and the return." : "Longer moving-time estimate; check terrain and turnaround time.";
     }
     document.getElementById("calcForm").addEventListener("submit", (e) => { e.preventDefault(); calc(); });
     ["miles","gain","pace","load"].forEach((id) => document.getElementById(id).addEventListener("input", calc));

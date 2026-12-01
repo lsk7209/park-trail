@@ -134,8 +134,8 @@ export const editorialPosts = [
   },
   {
     slug: "conservative-accessibility-national-park-trails",
-    title: "A Conservative Accessibility Guide to National Park Trails",
-    subtitle: "How to interpret paved, boardwalk, stroller-friendly and wheelchair access language without overclaiming.",
+    title: "Are National Park Trails Wheelchair Accessible? How to Check",
+    subtitle: "A paved path or boardwalk does not prove wheelchair access. Check the exact route, surface, slope, facilities and current park accessibility information before you go.",
     cat: "access",
     catLabel: "Access",
     tint: "#c8643b",
