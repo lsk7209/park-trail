@@ -92,7 +92,7 @@ window.SAMPLE = {
       "featured": false
     },
     {
-      "title": "A Conservative Accessibility Guide to National Park Trails",
+      "title": "Are National Park Trails Wheelchair Accessible? How to Check",
       "dek": "Accessibility claims can affect real safety and dignity. This guide explains why Gradient Trail treats them conservatively.",
       "cat": "access",
       "catLabel": "Access",

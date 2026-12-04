@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-11-30T22:31:07.810Z",
+  "fetchedAt": "2026-12-04T06:57:50.362Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,7 +12,8 @@
     "acad"
   ],
   "changedParks": [
-    "yellowstone"
+    "grand-canyon",
+    "rocky-mountain"
   ],
   "parks": [
     {
@@ -347,7 +348,7 @@
       "url": "https://www.nps.gov/grca/index.htm",
       "description": "Entirely within the state of Arizona, the park encompasses 278 miles (447 km) of the Colorado River and adjacent uplands. Located on the ancestral homelands of 11 present day Tribal Communities, Grand Canyon is one of the most spectacular examples of erosion anywhere in the world—a mile deep canyon unmatched in the incomparable vistas it offers visitors from both north and south rims.",
       "weatherInfo": "Since Grand Canyon has elevations that range from 2,500 feet at the bottom to 8,400 feet on the North Rim, weather can vary significantly depending on the season and the specific location within the park. Winters tend to be cold and snowy, and summers have periods of excessive heat. High temperatures inside the canyon tend to be 20 to 30 degrees warmer then on the canyon's rims. Weather conditions can change rapidly, so it's wise to check forecasts before visiting.",
-      "directionsInfo": "South Rim: Open all year, is located 60 miles north of Williams, Arizona (via route 64 from Interstate 40) and 80 miles northwest of Flagstaff (via route 180). Grand Canyon lies entirely within the state of Arizona. ---- North Rim: Select areas are open to public access between Oct 1 and Nov 14. View the park's news releases for details. The North Rim entrance station is located 30 miles south of Jacob Lake, AZ, on Highway 67; the actual rim of the canyon is an additional 14 miles south.",
+      "directionsInfo": "South Rim: Open all year, is located 60 miles north of Williams, AZ (via route 64 from Interstate 40) and 80 miles northwest of Flagstaff, AZ (via highway 180). Grand Canyon lies entirely within the state of Arizona. ---- North Rim: CLOSED for the winter at the entrance station. The North Rim is anticipated to reopen on May 15, 2027. The North Rim entrance station is located 30 miles south of Jacob Lake, AZ, on Highway 67; the actual rim of the canyon is an additional 14 miles south.",
       "directionsUrl": "http://www.nps.gov/grca/planyourvisit/directions.htm",
       "latLong": "lat:36.0001165336, long:-112.121516363",
       "addresses": [
@@ -533,14 +534,14 @@
           "id": "DF0F45FB-FEE4-47A9-ACD4-63E3DC9BF9DA",
           "name": "Trailer Village RV Park - South Rim",
           "url": "https://www.visitgrandcanyon.com/trailer-village-rv-park",
-          "description": "CLOSED as of August 31, 2026 due to Stage 4 water restrictions.",
+          "description": "Trailer Village® RV Park is the only RV campground with full hookups located inside the park on the South Rim. It offers 123 RV sites with water, sewer, and electric hookups, accommodating RVs up to 50 feet long. The park is open year-round and is conveniently located near Grand Canyon Village services, park shuttle stops, and the Canyon Rim Trail",
           "reservationUrl": "https://gc.synxis.com/rez.aspx?chain=398&template=respgc&shell=gccls&dest=gcnp&hotel=63275&_ga=2.214229012.246257283.1612044367-731013058.1606790486",
           "weatherOverview": "With an elevation spanning from around 2000 feet to over 8000 feet (760-2440m), the Grand Canyon area experiences a variety of weather conditions. This weather variety includes cold winters and mild pleasant summers, moderate humidity, and considerable diurnal temperature changes at the higher elevations, with hot and ",
           "numberOfSitesReservable": "123",
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "f5436eb9ba6d399924afcb14b2a2350525bf3eec30879bd94e478ade0c658283"
+      "contentHash": "39ffaa3a1f0d214b02e192b26fbe721023086f5e7173943041731e91a13dc290"
     },
     {
       "parkCode": "romo",
@@ -620,10 +621,10 @@
       ],
       "officialImages": [
         {
-          "title": "Cub Lake in fall",
-          "altText": "Cub Lake with reflections. Yellow and brown grasses line the edge of the lake.",
-          "credit": "NPS/J.Marino",
-          "url": "https://www.nps.gov/common/uploads/structured_data/8824D3C2-F84D-A622-C2DE87AC4B9A8BC9.jpg"
+          "title": "Nymph Lake in early December",
+          "altText": "A lake lined with pine trees is partly frozen",
+          "credit": "NPS",
+          "url": "https://www.nps.gov/common/uploads/structured_data/624A1136-0496-43E3-6DA9CA295E6B1C81.jpg"
         },
         {
           "title": "Hiking in fall",
@@ -632,20 +633,28 @@
           "url": "https://www.nps.gov/common/uploads/structured_data/883337BE-AC11-BF00-9E8B290B38A30A7F.jpeg"
         },
         {
-          "title": "Pika with thistle",
-          "altText": "A pika has harvested a tundra thistle",
-          "credit": "NPS/A.Schonlau",
-          "url": "https://www.nps.gov/common/uploads/structured_data/88439955-DB09-4F45-62A55C2E00A2C229.jpg"
+          "title": "Longs Peak and Mount Meeker",
+          "altText": "Snow dusts the surface of Longs Peak and Mount Meeker",
+          "credit": "NPS/D.Turk",
+          "url": "https://www.nps.gov/common/uploads/structured_data/884D97C7-DE25-EC69-F4D8B6378AA8E14C.jpg"
         }
       ],
       "alerts": [
         {
-          "id": "861414DC-48DA-496C-9110-1086D190B4FE",
-          "title": "Trail Ridge Road is Closed to Through Travel for the Season",
+          "id": "C45AB71F-1FBC-4695-BECB-F360D4DB018C",
+          "title": "Prescribed Fire Operations Underway on the East Side of RMNP",
           "category": "Park Closure",
-          "url": "https://www.nps.gov/romo/planyourvisit/road_status.htm",
-          "description": "Trail Ridge Road is closed on the east side of the park at Many Parks Curve and on the west side at Colorado River Trailhead. Trail Ridge Road is not designed as an all-season road. The road typically reopens to through travel during the last week of May, weather permitting. For the latest information on the status of Trail Ridge Road, call 970-586-1222.",
-          "lastIndexedDate": "2026-11-13 00:00:00.0"
+          "url": "https://www.nps.gov/romo/learn/fire-information-and-regulations.htm",
+          "description": "Ignitions are complete for this week's burn operation on Eagle Cliff. Fuels will continue to smolder, flames may be visible, and smoke will continue to linger over the next several days. As temperatures cool, smoke may settle in low-lying areas in the immediate vicinity of the burn area.",
+          "lastIndexedDate": "2026-12-03 00:00:00.0"
+        },
+        {
+          "id": "4403C03A-563E-4A7E-A1C2-1C5441A8E922",
+          "title": "Roads are snow-covered and icy. Vehicle Traction Law is active in RMNP.",
+          "category": "Park Closure",
+          "url": "",
+          "description": "Expect icy roads and winter driving conditions. All vehicles (including 4-Wheel Drive, All-Wheel Drive, and 2-Wheel Drive) must have properly rated tires (Mud and Snow, Mountain and Snow or All-Weather Tires) with a minimum of 3/16” tread. If you have improperly rated tires on your vehicle, then you must use an approved traction control device. These may include snow chains, cables, tire/snow socks, or studded tires.",
+          "lastIndexedDate": "2026-12-03 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -890,7 +899,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "421e2911d25ba8cc683f9aece2bd19225a9e75d6a0b05ea90942fb186683f0d1"
+      "contentHash": "438d6e983262c979b38ebe4a7e2773fa1007cb68adfd254ebb3239b121c7d6cc"
     },
     {
       "parkCode": "zion",
