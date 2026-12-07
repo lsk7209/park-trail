@@ -5,10 +5,10 @@
     "rocky-mountain"
   ],
   "parkCount": 6,
-  "alertCount": 16,
+  "alertCount": 15,
   "visitorCenterCount": 37,
   "campgroundCount": 43,
   "dryRun": false,
   "secretPrinted": false,
-  "generatedAt": "2026-12-04T06:57:50.362Z"
+  "generatedAt": "2026-12-07T22:50:27.923Z"
 }

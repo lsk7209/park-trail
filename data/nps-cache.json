@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-04T06:57:50.362Z",
+  "fetchedAt": "2026-12-07T22:50:27.923Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -453,14 +453,6 @@
           "url": "",
           "description": "Current trail closures: the entire North Kaibab Trail (including Cottonwood Campground), Phantom Ranch, Bright Angel Campground, Silver Bridge, and the Black Bridge. Please do not attempt to access the closed areas. Beginning Nov. 18, intermittent trail delays will occur just above 3-Mile Resthouse on the Bright Angel Trail as trail crew continues rockfall mitigation work.",
           "lastIndexedDate": "2026-11-13 00:00:00.0"
-        },
-        {
-          "id": "608538F9-D5D1-4AD4-BD95-6BB351146EDC",
-          "title": "INNER CANYON WATER SHUTOFFS",
-          "category": "Danger",
-          "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
-          "description": "Beginning Sep. 6, no potable water will be available in the inner canyon, including along the Bright Angel Trail (1.5 Mile Resthouse, 3-Mile Resthouse, Havasupai Gardens day use and campground). All backpackers and hikers should carry water filtration and treatment OR carry all water with them.",
-          "lastIndexedDate": "2026-09-11 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -514,7 +506,7 @@
           "id": "889D3F1F-C595-40D2-B66B-5DA52128DB6A",
           "name": "Desert View Campground (Reservations Required)",
           "url": "https://www.nps.gov/grca/planyourvisit/desert-view-campground.htm",
-          "description": "At the East Entrance, Desert View Campground offers a peaceful setting with 49 campsites. 30 feet (9.1 m) combined total length is the maximum length for RVs or vehicles pulling travel trailers. Campsites are available by reservation only at www.recreation.gov and can be made up to 6 months in advance, Sat. April 11, through the night of Sun. October 18, 2026. Make reservations online or call (877-444-6777). It is possible to make same day call-in and/or online reservations.",
+          "description": "At the East Entrance, Desert View Campground offers a peaceful setting with 49 campsites. 30 feet (9.1 m) combined total length is the maximum length for RVs or vehicles pulling travel trailers. Campsites are available by reservation only at www.recreation.gov and can be made up to 6 months in advance, Sat. April 10, through the night of Sun. October 10, 2027. Make reservations online or call (877-444-6777). It is possible to make same day call-in and/or online reservations.",
           "reservationUrl": "https://www.recreation.gov/camping/campgrounds/258825",
           "weatherOverview": "Late spring and early summer are the driest times of the year, with relative humidity often falling below 10% during the day. Early July through September is the the “monsoon” season. Strong ground-level heating creates updrafts of warm air, which produce powerful thunderstorms whenever there is sufficient moisture. Ni",
           "numberOfSitesReservable": "49",
@@ -524,7 +516,7 @@
           "id": "CBEBF627-E888-45E6-9E8C-6EA6AE9A1B2D",
           "name": "Mather Campground - South Rim",
           "url": "https://www.nps.gov/grca/planyourvisit/mather-campground-south-rim.htm",
-          "description": "Mather Campground is located in Grand Canyon Village on the South Rim of Grand Canyon National Park. There are 327 sites. Only dry camping is currently permitted due to Stage 4 water restrictions. Spigot access and bathroom faucets are turned off. No fires are currently allowed on the South Rim and inner canyon areas. Fire restrictions prohibit all wood burning and charcoal fires. No hookups are available, however there is a free dump station. Most RV spaces are pull-through.",
+          "description": "Mather Campground is located in Grand Canyon Village on the South Rim of Grand Canyon National Park. There are 327 sites. Only dry camping is currently permitted due to Stage 4 water restrictions. Spigot access and bathroom faucets are turned off. Drinking water is available from a large tank by the campground office. No hookups are available, however there is a free dump station. Most RV spaces are pull-through.",
           "reservationUrl": "https://www.recreation.gov/camping/campgrounds/232490",
           "weatherOverview": "With an elevation spanning from around 2000 feet to over 8000 feet (760-2440m), the Grand Canyon area experiences a variety of weather conditions. This weather variety includes cold winters and mild pleasant summers, moderate humidity, and considerable diurnal temperature changes at the higher elevations, with hot and ",
           "numberOfSitesReservable": "300",
@@ -541,7 +533,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "39ffaa3a1f0d214b02e192b26fbe721023086f5e7173943041731e91a13dc290"
+      "contentHash": "3c2cafd786d8e099790dac2e882398ed0ab818e5c1b9d6617586f0a72d3c5892"
     },
     {
       "parkCode": "romo",
@@ -642,19 +634,19 @@
       "alerts": [
         {
           "id": "C45AB71F-1FBC-4695-BECB-F360D4DB018C",
-          "title": "Prescribed Fire Operations Underway on the East Side of RMNP",
+          "title": "Prescribed Fire Operations on the East Side of RMNP",
           "category": "Park Closure",
           "url": "https://www.nps.gov/romo/learn/fire-information-and-regulations.htm",
-          "description": "Ignitions are complete for this week's burn operation on Eagle Cliff. Fuels will continue to smolder, flames may be visible, and smoke will continue to linger over the next several days. As temperatures cool, smoke may settle in low-lying areas in the immediate vicinity of the burn area.",
-          "lastIndexedDate": "2026-12-03 00:00:00.0"
+          "description": "Ignitions were completed on December 2, for burn operation on Eagle Cliff. Fuels will continue to smolder, flames may be visible, and smoke will continue to linger into the week of December 8.",
+          "lastIndexedDate": "2026-12-04 00:00:00.0"
         },
         {
           "id": "4403C03A-563E-4A7E-A1C2-1C5441A8E922",
-          "title": "Roads are snow-covered and icy. Vehicle Traction Law is active in RMNP.",
+          "title": "Winter storm forecast for weekend of December 5 and 6",
           "category": "Park Closure",
           "url": "",
-          "description": "Expect icy roads and winter driving conditions. All vehicles (including 4-Wheel Drive, All-Wheel Drive, and 2-Wheel Drive) must have properly rated tires (Mud and Snow, Mountain and Snow or All-Weather Tires) with a minimum of 3/16” tread. If you have improperly rated tires on your vehicle, then you must use an approved traction control device. These may include snow chains, cables, tire/snow socks, or studded tires.",
-          "lastIndexedDate": "2026-12-03 00:00:00.0"
+          "description": "Expect icy roads and winter driving conditions. Traction Laws may be enacted, which means all vehicles (including 4-Wheel Drive, All-Wheel Drive, and 2-Wheel Drive) must have properly rated tires (Mud and Snow, Mountain and Snow or All-Weather Tires) with a minimum of 3/16” tread. If you have improperly rated tires on your vehicle, then you must use an approved traction control device. These may include snow chains, cables, tire/snow socks, or studded tires.",
+          "lastIndexedDate": "2026-12-04 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -899,7 +891,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "438d6e983262c979b38ebe4a7e2773fa1007cb68adfd254ebb3239b121c7d6cc"
+      "contentHash": "3e3c4bd781f8fa28d893d16708c0856a5740d046ccfa5b66ebe22957d4f9f695"
     },
     {
       "parkCode": "zion",
