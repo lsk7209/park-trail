@@ -26,7 +26,7 @@ const filters = [
     label: "Easy flat trails",
     title: (park) => `Easy flat trails in ${park.name}`,
     description: "Lower-grade candidates sorted by gentleness score.",
-    predicate: (trail) => trail.maxGrade <= 5.5
+    predicate: (trail) => Number.isFinite(trail.maxGrade) && trail.maxGrade <= 5.5
   },
   {
     slug: "trails-under-2-miles",
@@ -40,7 +40,7 @@ const filters = [
     label: "Kid friendly trails",
     title: (park) => `Kid-friendly trails in ${park.name}`,
     description: "Routes with stronger family-fit scores and practical planning notes.",
-    predicate: (trail) => trail.family >= 85
+    predicate: (trail) => Number.isFinite(trail.family) && trail.family >= 85
   }
 ];
 
@@ -161,7 +161,11 @@ function parkUrl(park) {
   return `us-trails/parks/${park.slug}.html`;
 }
 
+const routeMetric = (value, unit) => value == null ? "Not verified" : `${value}${unit}`;
+const distanceText = (trail) => `${trail.distance} mi${trail.distanceBasis ? ` ${trail.distanceBasis}` : ""}`;
+
 function metricCards(trail) {
+  if (trail.gentle == null) return '<div class="panel"><p>Terrain scores are not shown because the route’s climbing and maximum grade are not verified.</p></div>';
   return `<div class="card-grid">
     <article class="site-card"><div class="site-card-body"><h3>${trail.gentle}/100 gentleness</h3><p>Calculated from short distance, low gain, max grade and route shape.</p></div></article>
     <article class="site-card"><div class="site-card-body"><h3>${trail.family}/100 family fit</h3><p>Weights route length, climb and simple logistics for mixed-age groups.</p></div></article>
@@ -969,10 +973,10 @@ function trailRows(trails, prefix) {
   }
   return `<div class="listing">${trails.map((trail) => `<a class="list-row" href="${prefix}${trailUrl(trail)}">
     <div><h3>${esc(trail.name)}</h3><p>${esc(trail.park)}, ${esc(trail.state)} <span class="dot-sep"></span>${esc(trail.type)} <span class="dot-sep"></span>${esc(trail.access)}</p></div>
-    <div><b>${trail.distance} mi</b><p>Distance</p></div>
-    <div><b>${trail.gain} ft</b><p>Gain</p></div>
-    <div><b>${trail.maxGrade}%</b><p>Max grade</p></div>
-    <div class="score"><b>${trail.gentle}/100 gentle</b><div class="bar"><span style="--w:${trail.gentle}%"></span></div></div>
+    <div><b>${distanceText(trail)}</b><p>Distance</p></div>
+    <div><b>${routeMetric(trail.gain, " ft")}</b><p>Gain</p></div>
+    <div><b>${routeMetric(trail.maxGrade, "%")}</b><p>Max grade</p></div>
+    ${trail.gentle == null ? '<div class="score"><b>Not scored</b></div>' : `<div class="score"><b>${trail.gentle}/100 gentle</b><div class="bar"><span style="--w:${trail.gentle}%"></span></div></div>`}
   </a>`).join("")}</div>`;
 }
 
@@ -1050,7 +1054,7 @@ for (const park of site.parks) {
         <p class="eyebrow">Park hub</p>
         <h1>${esc(park.name)} gentle trails</h1>
         <p class="lead">${esc(park.summary)}</p>
-        <div class="mini-meta"><span>${esc(park.state)}</span><span>${park.count} mapped candidates</span><span>Official alert check: ${esc(park.alert)}</span></div>
+        <div class="mini-meta"><span>${esc(park.state)}</span><span>${trails.length} route record${trails.length === 1 ? "" : "s"} on this site</span><span>Official alert check: ${esc(park.alert)}</span></div>
       </section>
       <section class="section tight wrap">
         <div class="section-head"><div><p class="eyebrow">Plan options</p><h2>Planning pages for ${esc(park.name)}</h2></div><p>Use these filters to narrow a shortlist, then confirm current conditions with the official park source.</p></div>
@@ -1104,7 +1108,7 @@ for (const trail of site.trails) {
   await write(path, doc({
     path,
     title: `${trail.name} terrain notes | Gradient Trail`,
-    description: `${trail.name} in ${trail.park}: ${trail.distance} miles, ${trail.gain} feet gain and ${trail.maxGrade}% max grade.`,
+    description: trail.sources ? trail.bestFor : `${trail.name} in ${trail.park}: ${trail.distance} miles, ${trail.gain} feet gain and ${trail.maxGrade}% max grade.`,
     active: "trails",
     noindex: true,
     body: (prefix) => `<main>
@@ -1112,12 +1116,12 @@ for (const trail of site.trails) {
         <p class="eyebrow">Trail detail</p>
         <h1>${esc(trail.name)}</h1>
         <p class="lead">${esc(trail.bestFor)}</p>
-        <div class="mini-meta"><span><a href="${prefix}${parkUrl(park)}">${esc(park.name)}</a></span><span>${trail.distance} mi</span><span>${trail.gain} ft gain</span><span>${trail.maxGrade}% max grade</span></div>
+        <div class="mini-meta"><span><a href="${prefix}${parkUrl(park)}">${esc(park.name)}</a></span><span>${distanceText(trail)}</span>${trail.gain == null ? "" : `<span>${trail.gain} ft gain</span>`}${trail.maxGrade == null ? "" : `<span>${trail.maxGrade}% max grade</span>`}</div>
       </section>
       <section class="section tight wrap">${metricCards(trail)}</section>
       <section class="section tight wrap">
         <div class="result-panel">
-          <div class="panel"><h2>Terrain notes</h2><p>This page is generated from the local route record. In production, geometry comes from route relations, elevation from DEM profiles and scores from deterministic L2 metrics.</p><div class="mini-meta"><span>${esc(trail.type)}</span><span>${esc(trail.feature)}</span><span>${esc(trail.source)}</span></div></div>
+          <div class="panel"><h2>Terrain notes</h2>${trail.sources ? `<p>${esc(trail.bestFor)} The exact maximum grade and cumulative climb are not verified on this site.</p><ul>${trail.sources.map(([label, href]) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`).join("")}</ul>` : '<p>This page is generated from the local route record. In production, geometry comes from route relations, elevation from DEM profiles and scores from deterministic L2 metrics.</p>'}<div class="mini-meta"><span>${esc(trail.type)}</span><span>${esc(trail.feature)}</span><span>${esc(trail.source)}</span></div></div>
           <div class="panel"><h2>Access caution</h2><p>${esc(trail.accessNote)}</p><p class="trust">Always check official park alerts and current trail conditions before visiting.</p></div>
         </div>
       </section>
@@ -1125,7 +1129,7 @@ for (const trail of site.trails) {
       <section class="section tight wrap">
         <div class="section-head"><div><p class="eyebrow">Internal links</p><h2>Related planning pages</h2></div></div>
         <div class="card-grid">
-          <a class="site-card" href="${prefix}us-trails/calculator.html"><div class="site-card-body"><h3>Estimate time</h3><p>Use this route's distance and gain in the calculator.</p></div></a>
+          <a class="site-card" href="${prefix}us-trails/calculator.html"><div class="site-card-body"><h3>Estimate time</h3><p>${trail.gain == null ? "Check official route dimensions before using the calculator." : "Use this route’s distance and gain in the calculator."}</p></div></a>
           <a class="site-card" href="${prefix}us-trails/compare.html"><div class="site-card-body"><h3>Compare with another route</h3><p>Put the grade and gentleness score next to another option.</p></div></a>
           <a class="site-card" href="${prefix}us-trails/methodology.html"><div class="site-card-body"><h3>Read methodology</h3><p>See how gentleness and access signals are treated.</p></div></a>
         </div>

@@ -54,13 +54,18 @@
     SITE.trails.forEach((trail, index) => { a.add(new Option(trail.name, index)); b.add(new Option(trail.name, index)); });
     b.value = "2";
     function row(label, x, y) { return `<tr><th>${label}</th><td>${x}</td><td>${y}</td></tr>`; }
+    const metric = (value, unit) => value == null ? "Not verified" : value + unit;
+    const distance = (trail) => trail.distance + " mi" + (trail.distanceBasis ? " " + trail.distanceBasis : "");
     function render() {
       const ta = SITE.trails[Number(a.value)];
       const tb = SITE.trails[Number(b.value)];
-      document.getElementById("compareTable").innerHTML = `<thead><tr><th>Metric</th><th>${ta.name}</th><th>${tb.name}</th></tr></thead><tbody>${row("Park", ta.park, tb.park)}${row("Distance", `${ta.distance} mi`, `${tb.distance} mi`)}${row("Gain", `${ta.gain} ft`, `${tb.gain} ft`)}${row("Max grade", `${ta.maxGrade}%`, `${tb.maxGrade}%`)}${row("Gentleness", `${ta.gentle}/100`, `${tb.gentle}/100`)}${row("Access signal", ta.access, tb.access)}</tbody>`;
+      document.getElementById("compareTable").innerHTML = `<thead><tr><th>Metric</th><th>${ta.name}</th><th>${tb.name}</th></tr></thead><tbody>${row("Park", ta.park, tb.park)}${row("Distance", distance(ta), distance(tb))}${row("Gain", metric(ta.gain, " ft"), metric(tb.gain, " ft"))}${row("Max grade", metric(ta.maxGrade, "%"), metric(tb.maxGrade, "%"))}${row("Gentleness", metric(ta.gentle, "/100"), metric(tb.gentle, "/100"))}${row("Access signal", ta.access, tb.access)}</tbody>`;
       ["A","B"].forEach((slot) => document.getElementById(`thumb${slot}`).innerHTML = "");
-      document.getElementById("thumbA").appendChild(Topo.topoThumb({ seed: ta.seed, tint: "#4f7f8f" }));
-      document.getElementById("thumbB").appendChild(Topo.topoThumb({ seed: tb.seed, tint: "#8a9d5e" }));
+      for (const [slot, trail, tint] of [["A", ta, "#4f7f8f"], ["B", tb, "#8a9d5e"]]) {
+        const thumb = document.getElementById("thumb" + slot);
+        if (trail.gentle == null) thumb.textContent = "No verified terrain profile.";
+        else thumb.appendChild(Topo.topoThumb({ seed: trail.seed, tint }));
+      }
     }
     [a,b].forEach((el) => el.addEventListener("change", render));
     render();

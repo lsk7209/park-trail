@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+import {test} from "node:test";
+
+test("NPS Pa'rus evidence stays consistent in data, route detail and finder", async () => {
+  const load = path => readFile(new URL("../" + path, import.meta.url), "utf8");
+  const data = JSON.parse(await load("data/site-content.json"));
+  const trail = data.trails.find(item => item.slug === "parus-trail");
+  assert.equal(trail.oneWayMiles, 1.75);
+  assert.equal(trail.distance, 2 * trail.oneWayMiles);
+  assert.equal(trail.distanceBasis, "round trip");
+  for (const key of ["gain", "maxGrade", "sustainedGrade", "gentle", "family", "difficulty"]) assert.equal(trail[key], null);
+  assert.doesNotMatch(trail.access, /Verified signals/);
+  const detail = await load("us-trails/parks/zion/trails/parus-trail.html");
+  assert.match(detail, /1\.75 miles one way/);
+  assert.match(detail, /3\.5 mi round trip/);
+  assert.match(detail, /8\.3% or higher/);
+  assert.match(detail, /www\.nps\.gov\/zion\/planyourvisit\/conditions\.htm/);
+  assert.match(detail, /noindex/);
+  assert.doesNotMatch(detail, /4\.9%|84\/100|Verified signals/);
+  const easy = await load("us-trails/parks/zion/easy-flat-trails.html");
+  assert.doesNotMatch(easy, /trails\/parus-trail/);
+  const finder = await load("us-trails/trails.html");
+  assert.match(finder, /3\.5 mi round trip/);
+  assert.doesNotMatch(finder.split("\n").find(line => line.includes("trails/parus-trail.html")), /4\.9%|84\/100|Verified signals/);
+  const parks = await load("us-trails/parks.html");
+  assert.doesNotMatch(parks, /mapped candidate routes/);
+  const hub = await load("us-trails/parks/zion.html");
+  assert.match(hub, /1 route record on this site/);
+});

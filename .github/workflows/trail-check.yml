@@ -1,0 +1,21 @@
+name: Trail fact checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  trail-facts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: npm run check
+      - run: node --test scripts/trail-facts.test.mjs
+      - name: Rebuild and check relevant generated route pages
+        run: |
+          npm run build:static
+          git diff --exit-code -- us-trails/assets/site-data.js us-trails/parks/*.html us-trails/parks/zion/easy-flat-trails.html us-trails/parks/zion/trails/parus-trail.html
