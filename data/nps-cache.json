@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-07T22:50:27.923Z",
+  "fetchedAt": "2026-12-11T02:35:37.785Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,8 +12,7 @@
     "acad"
   ],
   "changedParks": [
-    "grand-canyon",
-    "rocky-mountain"
+    "yellowstone"
   ],
   "parks": [
     {
@@ -1267,6 +1266,12 @@
       ],
       "officialImages": [
         {
+          "title": "Dark Wolf in Snow",
+          "altText": "A dark wolf stands in the snow and looks towards the viewer.",
+          "credit": "NPS / Jim Peaco",
+          "url": "https://www.nps.gov/common/uploads/structured_data/2930A635-D9D1-E48D-571A9BBB8F078588.jpg"
+        },
+        {
           "title": "Electric Peak Sunset",
           "altText": "The sun sets behind the sharp point of a snow-covered mountain; pink clouds are reflected in a pond",
           "credit": "NPS / Jacob W. Frank",
@@ -1277,12 +1282,6 @@
           "altText": "A geyser erupts steam in front of the bright sun.",
           "credit": "NPS / Jacob W. Frank",
           "url": "https://www.nps.gov/common/uploads/structured_data/28B56C01-ABED-ED7B-FDC8E6D3FC843D09.jpg"
-        },
-        {
-          "title": "Bison in Lamar Valley",
-          "altText": "Bison graze in sage brush",
-          "credit": "NPS / Brett Raeburn",
-          "url": "https://www.nps.gov/common/uploads/structured_data/29EB105C-BCE3-4859-9B83F22E1091AA2F.jpg"
         }
       ],
       "alerts": [
@@ -1669,7 +1668,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "f6de4b5a701bed8637a24f92ce167673b0d220bfd0d1f06f0bef9d1bdae782f0"
+      "contentHash": "39c4e741fdc9c73e3e0f86cae1e6e5defa6a9bba13d14d93c3bd8796d0c52a3b"
     },
     {
       "parkCode": "acad",

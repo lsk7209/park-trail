@@ -1,8 +1,7 @@
 {
   "changed": true,
   "changedParks": [
-    "grand-canyon",
-    "rocky-mountain"
+    "yellowstone"
   ],
   "parkCount": 6,
   "alertCount": 15,
@@ -10,5 +9,5 @@
   "campgroundCount": 43,
   "dryRun": false,
   "secretPrinted": false,
-  "generatedAt": "2026-12-07T22:50:27.923Z"
+  "generatedAt": "2026-12-11T02:35:37.785Z"
 }
