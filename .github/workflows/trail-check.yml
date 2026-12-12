@@ -1,5 +1,9 @@
 name: Trail fact checks
 on:
+  workflow_run:
+    workflows: ["NPS official data sync"]
+    branches: [main]
+    types: [completed]
   pull_request:
   push:
     branches: [main]
