@@ -1,6 +1,8 @@
 {
   "changed": true,
   "changedParks": [
+    "rocky-mountain",
+    "zion",
     "yellowstone"
   ],
   "parkCount": 6,
@@ -9,5 +11,5 @@
   "campgroundCount": 43,
   "dryRun": false,
   "secretPrinted": false,
-  "generatedAt": "2026-12-11T02:35:37.785Z"
+  "generatedAt": "2026-12-15T06:36:25.045Z"
 }

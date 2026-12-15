@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-11T02:35:37.785Z",
+  "fetchedAt": "2026-12-15T06:36:25.045Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,6 +12,8 @@
     "acad"
   ],
   "changedParks": [
+    "rocky-mountain",
+    "zion",
     "yellowstone"
   ],
   "parks": [
@@ -612,40 +614,32 @@
       ],
       "officialImages": [
         {
-          "title": "Nymph Lake in early December",
-          "altText": "A lake lined with pine trees is partly frozen",
+          "title": "Notchtop Mountain in winter",
+          "altText": "Notchtop mountain with a frozen lake in the foreground",
           "credit": "NPS",
-          "url": "https://www.nps.gov/common/uploads/structured_data/624A1136-0496-43E3-6DA9CA295E6B1C81.jpg"
+          "url": "https://www.nps.gov/common/uploads/structured_data/085DF23D-B12F-CD2D-A986EAE0DCC8B633.jpg"
         },
         {
-          "title": "Hiking in fall",
-          "altText": "A man is standing on a bridge and looking up at a waterfall",
+          "title": "Snow-covered path",
+          "altText": "A mountain trail is covered with snow",
           "credit": "NPS",
-          "url": "https://www.nps.gov/common/uploads/structured_data/883337BE-AC11-BF00-9E8B290B38A30A7F.jpeg"
+          "url": "https://www.nps.gov/common/uploads/structured_data/086CB354-941F-26FB-DCE6C11EBB8B57BF.jpeg"
         },
         {
-          "title": "Longs Peak and Mount Meeker",
-          "altText": "Snow dusts the surface of Longs Peak and Mount Meeker",
-          "credit": "NPS/D.Turk",
-          "url": "https://www.nps.gov/common/uploads/structured_data/884D97C7-DE25-EC69-F4D8B6378AA8E14C.jpg"
+          "title": "Elk in Moraine Park",
+          "altText": "Elk in a meadow",
+          "credit": "NPS",
+          "url": "https://www.nps.gov/common/uploads/structured_data/087AEBFC-ABDD-DA6D-B4FFD3E1904DB138.jpg"
         }
       ],
       "alerts": [
         {
-          "id": "C45AB71F-1FBC-4695-BECB-F360D4DB018C",
-          "title": "Prescribed Fire Operations on the East Side of RMNP",
-          "category": "Park Closure",
-          "url": "https://www.nps.gov/romo/learn/fire-information-and-regulations.htm",
-          "description": "Ignitions were completed on December 2, for burn operation on Eagle Cliff. Fuels will continue to smolder, flames may be visible, and smoke will continue to linger into the week of December 8.",
-          "lastIndexedDate": "2026-12-04 00:00:00.0"
-        },
-        {
           "id": "4403C03A-563E-4A7E-A1C2-1C5441A8E922",
-          "title": "Winter storm forecast for weekend of December 5 and 6",
+          "title": "Winter storm forecast for weekend of December 11-13",
           "category": "Park Closure",
           "url": "",
           "description": "Expect icy roads and winter driving conditions. Traction Laws may be enacted, which means all vehicles (including 4-Wheel Drive, All-Wheel Drive, and 2-Wheel Drive) must have properly rated tires (Mud and Snow, Mountain and Snow or All-Weather Tires) with a minimum of 3/16” tread. If you have improperly rated tires on your vehicle, then you must use an approved traction control device. These may include snow chains, cables, tire/snow socks, or studded tires.",
-          "lastIndexedDate": "2026-12-04 00:00:00.0"
+          "lastIndexedDate": "2026-12-11 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -890,7 +884,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "3e3c4bd781f8fa28d893d16708c0856a5740d046ccfa5b66ebe22957d4f9f695"
+      "contentHash": "7fb4c644c62136cd734a8cc37299e29830c6537db7e10049069ecd4c9cb0862b"
     },
     {
       "parkCode": "zion",
@@ -1036,6 +1030,14 @@
           "url": "",
           "description": "The Watchman Trail is closed pending repairs.",
           "lastIndexedDate": "2026-09-29 00:00:00.0"
+        },
+        {
+          "id": "D767AD12-5D66-4094-A2B5-2E85B5FD3549",
+          "title": "Weeping Rock Trail Closed",
+          "category": "Park Closure",
+          "url": "",
+          "description": "Weeping Rock Trail closed due to falling ice and hazardous conditions.",
+          "lastIndexedDate": "2026-12-13 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -1147,7 +1149,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "6e4e404f47e3d88cc184ac15d31a1c021b2f08e96666803ad82012a4d57414a2"
+      "contentHash": "31fb70c7e1d49c12583a60aea9de032c11e074283c7b57d96b1b93fda6df887c"
     },
     {
       "parkCode": "yell",
@@ -1351,7 +1353,7 @@
           "id": "24014C78-9C04-4986-BDE7-D681EAFB76CC",
           "name": "Fishing Bridge Visitor Center and Trailside Museum",
           "url": "https://www.nps.gov/yell/planyourvisit/fishing-bridge-visitor-center.htm",
-          "description": "The distinctive stone-and-log architecture of this old building—known as \"parkitecture\"—was one of several prototypes for park buildings around the country. Today, the visitor center and museum highlight the ecology of Yellowstone Lake, focusing on birds. Also stop by to visit with a ranger and find out when ranger programs are scheduled, buy a fishing permit (payable by debit or credit card), pick up a souvenir, or take in some truly stunning views of Yellowstone Lake and the surrounding mounta",
+          "description": "The distinctive stone-and-log architecture of this old building—known as \"parkitecture\"—was one of several prototypes for park buildings around the country. Today, the visitor center and museum highlight the ecology of Yellowstone Lake, focusing on birds. Also stop by to visit with a ranger and find out when ranger programs are scheduled, pick up a souvenir, or take in some truly stunning views of Yellowstone Lake and the surrounding mountains.",
           "directionsInfo": "Fishing Bridge Museum is situated near the north shore of Yellowstone Lake on the East Entrance Road. It can be accessed from the east and west directions.",
           "directionsUrl": "http://www.nps.gov/yell/planyourvisit/directions.htm",
           "addresses": [
@@ -1668,7 +1670,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "39c4e741fdc9c73e3e0f86cae1e6e5defa6a9bba13d14d93c3bd8796d0c52a3b"
+      "contentHash": "b77b3c72a352e4d6bae8f1d50842b064ef517a2fd3b5a1027aad1e605b229cdc"
     },
     {
       "parkCode": "acad",
