@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-15T06:36:25.045Z",
+  "fetchedAt": "2026-12-17T15:47:47.371Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,7 +12,6 @@
     "acad"
   ],
   "changedParks": [
-    "rocky-mountain",
     "zion",
     "yellowstone"
   ],
@@ -1030,14 +1029,6 @@
           "url": "",
           "description": "The Watchman Trail is closed pending repairs.",
           "lastIndexedDate": "2026-09-29 00:00:00.0"
-        },
-        {
-          "id": "D767AD12-5D66-4094-A2B5-2E85B5FD3549",
-          "title": "Weeping Rock Trail Closed",
-          "category": "Park Closure",
-          "url": "",
-          "description": "Weeping Rock Trail closed due to falling ice and hazardous conditions.",
-          "lastIndexedDate": "2026-12-13 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -1149,7 +1140,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "31fb70c7e1d49c12583a60aea9de032c11e074283c7b57d96b1b93fda6df887c"
+      "contentHash": "6e4e404f47e3d88cc184ac15d31a1c021b2f08e96666803ad82012a4d57414a2"
     },
     {
       "parkCode": "yell",
@@ -1296,12 +1287,12 @@
           "lastIndexedDate": "2026-07-01 00:00:00.0"
         },
         {
-          "id": "A14CFF34-4733-46E8-8527-B7A93B4C25CD",
-          "title": "Most Park Roads Closed to All Vehicles",
+          "id": "87863FDA-8B47-4D89-B799-7385736AA528",
+          "title": "Most Park Roads Open to Guided Oversnow Tours Only",
           "category": "Park Closure",
           "url": "https://www.nps.gov/yell/planyourvisit/parkroads.htm",
-          "description": "Most roads are closed to prepare for commercially-guided snowcoach and snowmobile travel during the winter season, which will begin December 15 (weather depending). The road between the North and Northeast entrances is the only road open year-round to regular vehicles.",
-          "lastIndexedDate": "2026-10-29 00:00:00.0"
+          "description": "In winter, most roads are only open to commercially-guided snowcoach and snowmobile tours. The road between the North and Northeast entrances is the only road open year-round to regular vehicles.",
+          "lastIndexedDate": "2026-12-15 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -1670,7 +1661,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "b77b3c72a352e4d6bae8f1d50842b064ef517a2fd3b5a1027aad1e605b229cdc"
+      "contentHash": "6f1d4c8958c06788ddd2fa6db6e71f2f503099af454ceb1762be3540fb37b012"
     },
     {
       "parkCode": "acad",
