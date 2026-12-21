@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-17T15:47:47.371Z",
+  "fetchedAt": "2026-12-21T18:55:22.344Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,8 +12,9 @@
     "acad"
   ],
   "changedParks": [
-    "zion",
-    "yellowstone"
+    "yosemite",
+    "rocky-mountain",
+    "zion"
   ],
   "parks": [
     {
@@ -121,11 +122,11 @@
       "alerts": [
         {
           "id": "66925B3A-390A-40B0-AEBE-D4EB6D5A0528",
-          "title": "Tioga and Glacier Point Roads are closed due snow",
+          "title": "Tioga and Glacier Point Roads are closed due to snow",
           "category": "Park Closure",
           "url": "https://www.nps.gov/yose/planyourvisit/wroads.htm",
           "description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are closed for the season. They usually reopen in late May or June, depending on conditions.",
-          "lastIndexedDate": "2026-11-17 00:00:00.0"
+          "lastIndexedDate": "2026-12-17 00:00:00.0"
         },
         {
           "id": "2ED024D4-398B-4FE4-989D-7DE85F71E2D6",
@@ -336,7 +337,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "341fc1b9f1cd8c774e44165ee2d0ae10b62166cd4a1fb94a5a5ddd0e63dd4ed4"
+      "contentHash": "a61554f28f85681f3e79a1b117870770eb7182b2b2d0e7e6b5986778214f42f1"
     },
     {
       "parkCode": "grca",
@@ -631,16 +632,7 @@
           "url": "https://www.nps.gov/common/uploads/structured_data/087AEBFC-ABDD-DA6D-B4FFD3E1904DB138.jpg"
         }
       ],
-      "alerts": [
-        {
-          "id": "4403C03A-563E-4A7E-A1C2-1C5441A8E922",
-          "title": "Winter storm forecast for weekend of December 11-13",
-          "category": "Park Closure",
-          "url": "",
-          "description": "Expect icy roads and winter driving conditions. Traction Laws may be enacted, which means all vehicles (including 4-Wheel Drive, All-Wheel Drive, and 2-Wheel Drive) must have properly rated tires (Mud and Snow, Mountain and Snow or All-Weather Tires) with a minimum of 3/16” tread. If you have improperly rated tires on your vehicle, then you must use an approved traction control device. These may include snow chains, cables, tire/snow socks, or studded tires.",
-          "lastIndexedDate": "2026-12-11 00:00:00.0"
-        }
-      ],
+      "alerts": [],
       "visitorCenters": [
         {
           "id": "6024ADBB-9505-45FD-A9AE-FF50CDA658A0",
@@ -712,7 +704,7 @@
           "id": "8E0D534D-3945-42D6-8143-4F00007638F5",
           "name": "Holzwarth Historic Site",
           "url": "",
-          "description": "Explore the Holzwarth Historic Site, where the Never Summer Ranch and the Holzwarth Trout Lodge was operated by the Holzwarth family through multiple generations from the 1910s to 1970s. Located on the west side of Rocky Mountain National Park eight miles east of (12.8 km) the Kawuneeche Visitor Center. The grounds of the Holzwarth Historic Site are open year-round, 24 hours a day. Beginning on May 23, buildings will be open from 9:30 a.m. to 2:30 p.m., conditions permitting.",
+          "description": "Explore the Holzwarth Historic Site, where the Never Summer Ranch and the Holzwarth Trout Lodge was operated by the Holzwarth family through multiple generations from the 1910s to 1970s. Located on the west side of Rocky Mountain National Park eight miles east of (12.8 km) the Kawuneeche Visitor Center. The grounds of the Holzwarth Historic Site are open year-round, 24 hours a day. During the winter season, the buildings are closed.",
           "directionsInfo": "Explore the Holzwarth Historic Site, located on the west side of Rocky Mountain National Park along Trail Ridge Road eight miles (12.8 km) from the Kawuneeche Visitor Center, north of the Grand Lake Entrance. Park your vehicle at the Holzwarth Historic Site parking area and walk down a dirt path along the Colorado Rive",
           "directionsUrl": "",
           "addresses": [
@@ -765,7 +757,7 @@
           "id": "674B1262-7CAF-40BA-9CF8-608703A95A8A",
           "name": "Kawuneeche Visitor Center",
           "url": "",
-          "description": "Open daily, the Kawuneeche Visitor Center is located along U.S. Highway 34 on the west side of RMNP, north of the town of Grand Lake.",
+          "description": "Located on the west side of Rocky Mountain National Park, Kawuneeche Visitor Center is located along U.S. Highway 34/Trail Ridge Road, approximately 2 miles north of the town of Grand Lake.",
           "directionsInfo": "One mile north of the town of Grand Lake on the east side of Trail Ridge Road/ US Highway 34 at the entrance to the park",
           "directionsUrl": "",
           "addresses": [
@@ -787,7 +779,7 @@
           "id": "C8DCF727-A024-419F-96A7-B341A8FA6721",
           "name": "Moraine Park Discovery Center",
           "url": "",
-          "description": "The Nature Store in the Moraine Park Discovery Center is open daily. This store is managed by Rocky Mountain Conservancy. Ranger-led activities have ended at Moraine Park Discovery Center for the season. We look forward to seeing you again next summer!",
+          "description": "The Moraine Park Discovery Center is closed for the winter season. We look forward to seeing you again next summer!",
           "directionsInfo": "Moraine Park Discover Center is located on Bear Lake Road, approximately 1.5 miles from the Beaver Meadows Entrance.",
           "directionsUrl": "",
           "addresses": [
@@ -809,7 +801,7 @@
           "id": "3C332C63-87D4-4E7D-A2F0-3C6E8DA48B23",
           "name": "Sheep Lakes Information Station",
           "url": "https://www.nps.gov/romo/planyourvisit/visitorcenters.htm",
-          "description": "Sheep Lakes, located in Horseshoe Park, is a great place to view wildlife. This parking area and viewpoint are open year-round daily 24 hours a day. The Sheep Lakes Information Station is open daily from mid-May to mid-August from 9:30 a.m. to 4:30 p.m.",
+          "description": "Sheep Lakes, located in Horseshoe Park, is a great place to view wildlife. This parking area and viewpoint are open year-round daily 24 hours a day. The Sheep Lakes Information Station is closed during the winter season.",
           "directionsInfo": "In Horseshoe Park on US Hwy 34 west of Estes Park.",
           "directionsUrl": "",
           "addresses": [
@@ -883,7 +875,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "7fb4c644c62136cd734a8cc37299e29830c6537db7e10049069ecd4c9cb0862b"
+      "contentHash": "9d583e1ed28d5070b63b33c091e0064df5714e43c3ce777ec8cf698253576a91"
     },
     {
       "parkCode": "zion",
@@ -1021,14 +1013,6 @@
           "url": "https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm",
           "description": "Do not submerge your head in or drink instream water in Zion National Park.",
           "lastIndexedDate": "2026-09-16 00:00:00.0"
-        },
-        {
-          "id": "CDD9D321-49B3-4C74-89AD-A186807220E6",
-          "title": "Watchman Trail closed",
-          "category": "Park Closure",
-          "url": "",
-          "description": "The Watchman Trail is closed pending repairs.",
-          "lastIndexedDate": "2026-09-29 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -1140,7 +1124,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "6e4e404f47e3d88cc184ac15d31a1c021b2f08e96666803ad82012a4d57414a2"
+      "contentHash": "a3a626eab3bdf4a11c48f17d5570cf8e3ed893648b9a419601ebd6378ce5f8f1"
     },
     {
       "parkCode": "yell",
