@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-21T18:55:22.344Z",
+  "fetchedAt": "2026-12-24T16:28:53.119Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,9 +12,7 @@
     "acad"
   ],
   "changedParks": [
-    "yosemite",
-    "rocky-mountain",
-    "zion"
+    "acadia"
   ],
   "parks": [
     {
@@ -1746,11 +1744,11 @@
       "alerts": [
         {
           "id": "F8AFCEAD-7E34-4C99-8AF6-C0B7C376C8FB",
-          "title": "Eastern Section of Beech Mountain Loop Trail Closed for Repairs",
+          "title": "Eastern Section of Beech Mountain Loop Trail Closed for Repairs.",
           "category": "Park Closure",
           "url": "",
           "description": "Starting Sept 21, the eastern section of the Beech Mountain Loop Trail will be closed for repairs from a junction just beyond the parking lot to just below the summit at the fire tower. Three alternate routes to the summit are available: the outer loop of the Beech Mountain Loop Trail, Beech South Ridge Trail and Beech West Ridge Trail.",
-          "lastIndexedDate": "2026-09-30 00:00:00.0"
+          "lastIndexedDate": "2026-12-21 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -1929,7 +1927,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "160f402cbd3aa2369d4110706ee993c57f74668843629982046ac546dd91e569"
+      "contentHash": "2399bef611e7ea7e57a8d2600ef30bedb92d20a1317646cbb41a18878030ca63"
     }
   ]
 }

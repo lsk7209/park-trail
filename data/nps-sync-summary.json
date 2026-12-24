@@ -1,9 +1,7 @@
 {
   "changed": true,
   "changedParks": [
-    "yosemite",
-    "rocky-mountain",
-    "zion"
+    "acadia"
   ],
   "parkCount": 6,
   "alertCount": 12,
@@ -11,5 +9,5 @@
   "campgroundCount": 43,
   "dryRun": false,
   "secretPrinted": false,
-  "generatedAt": "2026-12-21T18:55:22.344Z"
+  "generatedAt": "2026-12-24T16:28:53.119Z"
 }
