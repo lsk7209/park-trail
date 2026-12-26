@@ -56,6 +56,8 @@ const requiredFiles = [
   "us-trails/assets/sample-data.js",
   "us-trails/assets/site-data.js",
   "us-trails/assets/hero-gentle-trail.png",
+  "us-trails/assets/hero-gentle-trail-960.webp",
+  "us-trails/assets/hero-gentle-trail-1536.webp",
   "about.html",
   "contact.html",
   "privacy.html",
@@ -575,7 +577,11 @@ const coreSchemaOk = coreSchemaPages.every((content) => /<script type="applicati
 
 const homeHeroImageOk = /<img class="hero-media"[^>]+src="us-trails\/assets\/hero-gentle-trail\.png"[^>]+width="1536"[^>]+height="1024"[^>]+alt="[^"]+"/.test(home)
   && /fetchpriority="high"/.test(home)
-  && /\.hero-media/.test(css);
+  && /\.hero-media/.test(css)
+  && /<picture>\s*<source type="image\/webp"[^>]*>\s*<img class="hero-media"/.test(home)
+  && !css.includes("hero-gentle-trail.png")
+  && !/<link[^>]*rel="preload"[^>]*hero-gentle-trail\.png/.test(home)
+  && [960, 1536].every(width => home.includes('hero-gentle-trail-' + width + '.webp ' + width + 'w'));
 
 const npsCacheText = JSON.stringify(npsCache);
 const npsCacheSafeOk = npsCache.schemaVersion === 1

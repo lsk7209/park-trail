@@ -285,13 +285,7 @@ th,
   border-bottom: 1px solid var(--line);
 }
 
-.hero-shell::before {
-  content: none;
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background: var(--hero-image, url("hero-gentle-trail.png")) center / cover no-repeat;
-}
+.hero-shell > picture { display: contents; }
 
 .hero-media {
   position: absolute;
@@ -951,6 +945,14 @@ th,
 }
 
 @media (max-width: 720px) {
+  .hero-shell::after {
+    background: linear-gradient(0deg, #f6f1e8 0%, rgba(246,241,232,.88) 40%, rgba(246,241,232,.72) 59%, transparent 90%);
+  }
+
+  .hero-copy .lead {
+    color: var(--ink);
+  }
+
   .wrap {
     width: calc(100% - 28px);
     max-width: 1120px;
