@@ -634,7 +634,7 @@ const sitemapMetadataOk = sitemapLocs.length === 13 + npsOfficialPaths.length + 
 
 const expectations = [
   ["home page", /Gradient Trail/.test(home) && /Find gentle trails/.test(home)],
-  ["home navigation", /us-trails\/trails\.html/.test(home) && /blog\/index\.html/.test(home)],
+  ["home navigation", home.includes('href="/us-trails/trails"') && home.includes('href="/blog"')],
   ["open graph metadata", /property="og:title"/.test(home) && /property="og:description"/.test(article) && /name="twitter:card"/.test(blogIndex)],
   ["primary tool pages enhanced", primaryToolPagesEnhancedOk],
   ["calculator source disclosure", calculatorSourceDisclosureOk],
