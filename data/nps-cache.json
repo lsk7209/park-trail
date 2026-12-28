@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-24T16:28:53.119Z",
+  "fetchedAt": "2026-12-28T19:59:44.620Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -12,7 +12,7 @@
     "acad"
   ],
   "changedParks": [
-    "acadia"
+    "yosemite"
   ],
   "parks": [
     {
@@ -123,8 +123,8 @@
           "title": "Tioga and Glacier Point Roads are closed due to snow",
           "category": "Park Closure",
           "url": "https://www.nps.gov/yose/planyourvisit/wroads.htm",
-          "description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are closed for the season. They usually reopen in late May or June, depending on conditions.",
-          "lastIndexedDate": "2026-12-17 00:00:00.0"
+          "description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road beyond Badger Pass are closed for the season. They usually reopen in late May or June, depending on conditions.",
+          "lastIndexedDate": "2026-12-24 00:00:00.0"
         },
         {
           "id": "2ED024D4-398B-4FE4-989D-7DE85F71E2D6",
@@ -335,7 +335,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "a61554f28f85681f3e79a1b117870770eb7182b2b2d0e7e6b5986778214f42f1"
+      "contentHash": "13d73c4ab8b08f57fd3cd770d30f63b269866226eda5099d4608a5854a14000e"
     },
     {
       "parkCode": "grca",
