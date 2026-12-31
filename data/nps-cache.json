@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "National Park Service API",
   "sourceDocs": "https://www.nps.gov/subjects/developer/api-documentation.htm",
-  "fetchedAt": "2026-12-28T19:59:44.620Z",
+  "fetchedAt": "2026-12-31T17:09:56.164Z",
   "parkCodes": [
     "yose",
     "grca",
@@ -124,7 +124,7 @@
           "category": "Park Closure",
           "url": "https://www.nps.gov/yose/planyourvisit/wroads.htm",
           "description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road beyond Badger Pass are closed for the season. They usually reopen in late May or June, depending on conditions.",
-          "lastIndexedDate": "2026-12-24 00:00:00.0"
+          "lastIndexedDate": "2026-12-30 00:00:00.0"
         },
         {
           "id": "2ED024D4-398B-4FE4-989D-7DE85F71E2D6",
@@ -133,6 +133,22 @@
           "url": "https://www.nps.gov/yose/planyourvisit/tirechains.htm",
           "description": "Carry tire chains in your car and be prepared to use them (even if your car has four-wheel drive): chains may become mandatory at any time. Drive carefully even when there are no chain requirements: you may encounter icy spots on mostly dry roads.",
           "lastIndexedDate": "2026-11-24 00:00:00.0"
+        },
+        {
+          "id": "84A3E324-2998-450B-9E39-ED01C1730755",
+          "title": "Winter storm forecast: carry tire chains and be prepared for road closures",
+          "category": "Park Closure",
+          "url": "",
+          "description": "Tire chain requirements and some road closures are likely through December 31, due to a forecast of heavy rain and snow. Call 209/372-0200 (then 1, 1) for current road status within Yosemite National Park.",
+          "lastIndexedDate": "2026-12-28 00:00:00.0"
+        },
+        {
+          "id": "ACC0FA19-13E2-4B2E-B0E0-A4D0CD74EE41",
+          "title": "Yosemite National Park will temporarily close on December 30 at 8 am",
+          "category": "Park Closure",
+          "url": "https://www.nps.gov/yose/learn/news/yosemite-national-park-announces-temporary-closure-due-to-winter-storm.htm",
+          "description": "As a public safety precaution, Yosemite National Park will close to visitors at 8 a.m. Dec. 30 due to forecasted severe weather conditions. The closure applies to the entire park and will remain in effect until 8 a.m. Friday, Jan. 1, 2027, unless extended. The closure does not apply to visitors who have existing lodging reservations at Curry Village (except tent cabins), Yosemite Valley Lodge, The Ahwahnee, or rentals in Wawona, Foresta, and Yosemite West.",
+          "lastIndexedDate": "2026-12-29 00:00:00.0"
         }
       ],
       "visitorCenters": [
@@ -335,7 +351,7 @@
           "numberOfSitesFirstComeFirstServe": "0"
         }
       ],
-      "contentHash": "13d73c4ab8b08f57fd3cd770d30f63b269866226eda5099d4608a5854a14000e"
+      "contentHash": "e4215fbf2af69dc8073cdbd69fc078ef5fbf51cf321723d3df667d63b22214af"
     },
     {
       "parkCode": "grca",
